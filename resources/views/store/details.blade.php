@@ -1,0 +1,22 @@
+@extends('layouts.app')
+@section('content')
+<div>
+	<h1></h1>
+	<table class="table zebra table-dark">
+		<tr>
+			<th></th>
+			<th>Product</th>
+			<th>Price</th>
+			<th>Quantity</th>
+			<th>Total</th>
+		</tr>
+		<tr>
+			<td></td>
+			<td>.</td>
+			<td>.</td>
+			<td>.</td>
+			<td>.</td>
+		</tr>
+	</table>
+</div>
+@endsection
